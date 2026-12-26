@@ -1,0 +1,27 @@
+{
+  "name": "threads-posting-specialist",
+  "displayName": "Threads Posting Specialist - Ryze",
+  "version": "1.0.0",
+  "description": "Threads posts from idea to result. Finds conversation starters in your daily work, writes short Threads posts and connected posts in your voice, and plans a week that fits your hours. Reviews which posts got more views and replies than usual for your account. Checks length, topic tag, links, facts and rights before a post goes out. Works with pasted text, or with an MCP connector for Threads that you choose. Nothing is published, scheduled or changed without your approval.",
+  "author": {
+    "name": "MediaRyze",
+    "url": "https://github.com/MediaRyze"
+  },
+  "homepage": "https://github.com/MediaRyze/threads-posting-specialist",
+  "repository": "https://github.com/MediaRyze/threads-posting-specialist",
+  "privacyPolicyUrl": "https://github.com/MediaRyze/threads-posting-specialist/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/MediaRyze/threads-posting-specialist/issues",
+  "documentationUrl": "https://github.com/MediaRyze/threads-posting-specialist#readme",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "threads",
+    "threads-posts",
+    "social-media",
+    "content-calendar",
+    "copywriting",
+    "post-scheduling",
+    "social-media-analytics"
+  ],
+  "skills": "./skills"
+}
